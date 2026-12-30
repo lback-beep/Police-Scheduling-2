@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="dashboard">
   <meta name="design-style" content="aurora">
-  <title>臺灣派出所 AI 智慧排班決策展示系統_(黃富源教授系列規劃，劉祥得執行)</title>
+  <title>臺灣派出所 AI 智慧排班決策展示系統</title>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
@@ -137,6 +137,14 @@
       color: var(--on-surface-variant);
       margin: 0;
       max-width: 72ch;
+    }
+    .planner-credit {
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-xs) 0;
     }
     .section-title {
       font-family: var(--font-headline);
@@ -764,7 +772,8 @@
     <!-- Hero Header & AI Solver Control Strip -->
     <header class="panel hero-head">
       <div>
-        <h1 class="page-title">臺灣派出所 AI 智慧排班決策展示系統(黃富源教授系列規劃，劉祥得執行)</h1>
+        <p class="planner-credit">黃富源、劉祥得規劃</p>
+        <h1 class="page-title">臺灣派出所 AI 智慧排班決策展示系統</h1>
         <p class="page-subtitle">
           以《警察勤務條例》與勤休制度四大標準為數學基礎，結合 100 筆實務模擬員警資料，即時展示啟發式演算法如何在滿足 H1–H8 法定硬約束的前提下，最小化 S1–S6 軟約束懲罰目標函數。
         </p>
@@ -2702,3 +2711,4 @@
   </script>
 </body>
 </html>
+
